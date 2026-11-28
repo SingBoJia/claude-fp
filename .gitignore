@@ -2,3 +2,4 @@ backups/*.zip
 *.zip
 node_modules/
 
+reports/

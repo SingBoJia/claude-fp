@@ -136,7 +136,7 @@ Expand-Archive -Path "E:\5_Tools\claude-fp\backups\claude1-20261128-060219.zip" 
 claude-fp\
 ├─ scripts\   setup-ten / launch / switch / fp.mjs / compare / snapshot
 ├─ web\       fp.html 指纹采集页
-├─ reports\   实测 JSON
+├─ reports\   实测 JSON（仅本地，不入库）
 ├─ backups\   claude1 完整存档（zip 已 gitignore）
 └─ docs\      manual-v1.md 旧版技术手册
 ```
