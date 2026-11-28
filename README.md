@@ -2,6 +2,8 @@
 
 Firefox 多配置隔离 + 指纹基线 + 存档/还原。2026-11-28 本机排查与落地的完整产物。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## 这是什么
 
 在 Windows 上把 N 个账号拆进 N 个独立的 Firefox 配置（profile）：每套配置有独立的 cookie / localStorage / IndexedDB，有独立且**可复现**的指纹面，能打包存档、按哈希校验、随时还原。
@@ -140,3 +142,7 @@ claude-fp\
 ├─ backups\   claude1 完整存档（zip 已 gitignore）
 └─ docs\      manual-v1.md 旧版技术手册
 ```
+
+## 许可证
+
+MIT License，见 [LICENSE](LICENSE)。Copyright (c) 2026 SingBoJia。
