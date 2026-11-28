@@ -1,0 +1,61 @@
+{
+  "label": "claude1_restored",
+  "profile": "C:\\Users\\<user>\\AppData\\Local\\Temp\\ffrestore_test",
+  "measuredAt": "2026-11-28T14:04:02.560Z",
+  "browser": "firefox-headless",
+  "hash": "4c7a189b7e8a5c33f54652b45edd700c9c72b731fc50e472633673a6a92c9a8b",
+  "data": {
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+    "appVersion": "5.0 (Windows)",
+    "platform": "Win32",
+    "oscpu": "Windows NT 10.0; Win64; x64",
+    "buildID": "20181001000000",
+    "languages": [
+      "en-CA",
+      "en-US",
+      "en"
+    ],
+    "language": "en-CA",
+    "hardwareConcurrency": 32,
+    "deviceMemory": null,
+    "maxTouchPoints": 0,
+    "plugins": 5,
+    "doNotTrack": "unspecified",
+    "cookieEnabled": true,
+    "timezone": "America/Los_Angeles",
+    "tzOffsetMinutes": 480,
+    "screen": "1366x768x1366x720x24x24",
+    "window": "1128x902x1169x987",
+    "dpr": 1,
+    "canvasHash": "cbf99ae69fdfb9f3297d55c657b3563a8ea3f6c07aa1e6edc33d41dbb9e02a48",
+    "canvasLen": 5154,
+    "webgl": {
+      "ok": true,
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 980 Direct3D11 vs_5_0 ps_5_0), or similar",
+      "params": [
+        16384
+      ],
+      "pixel": "51,102,153,255"
+    },
+    "fonts": [
+      "Arial",
+      "Calibri",
+      "Cambria",
+      "Consolas",
+      "Courier New",
+      "Georgia",
+      "Impact",
+      "Microsoft YaHei",
+      "SimSun",
+      "Segoe UI",
+      "Tahoma",
+      "Times New Roman",
+      "Verdana"
+    ],
+    "rtc": {
+      "api": "absent"
+    },
+    "storageEstimate": 10
+  }
+}

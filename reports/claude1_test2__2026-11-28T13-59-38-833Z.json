@@ -1,0 +1,61 @@
+{
+  "label": "claude1_test2",
+  "profile": "C:\\Users\\<user>\\AppData\\Local\\Temp\\ffprofA_test",
+  "measuredAt": "2026-11-28T13:59:38.833Z",
+  "browser": "firefox-headless",
+  "hash": "4ab6c1c4bfc9b43870d0d68099e2ff2197bad7d566e6410b527135f3bcef2529",
+  "data": {
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+    "appVersion": "5.0 (Windows)",
+    "platform": "Win32",
+    "oscpu": "Windows NT 10.0; Win64; x64",
+    "buildID": "20181001000000",
+    "languages": [
+      "en-CA",
+      "en-US",
+      "en"
+    ],
+    "language": "en-CA",
+    "hardwareConcurrency": 32,
+    "deviceMemory": null,
+    "maxTouchPoints": 0,
+    "plugins": 5,
+    "doNotTrack": "unspecified",
+    "cookieEnabled": true,
+    "timezone": "America/Los_Angeles",
+    "tzOffsetMinutes": 480,
+    "screen": "1366x768x1366x720x24x24",
+    "window": "1128x902x1169x987",
+    "dpr": 1,
+    "canvasHash": "d14025d602fcd6712115a2bdc16d57b9cb0bb14812ddc2da33f3ae52b193208e",
+    "canvasLen": 5154,
+    "webgl": {
+      "ok": true,
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 980 Direct3D11 vs_5_0 ps_5_0), or similar",
+      "params": [
+        16384
+      ],
+      "pixel": "51,102,153,255"
+    },
+    "fonts": [
+      "Arial",
+      "Calibri",
+      "Cambria",
+      "Consolas",
+      "Courier New",
+      "Georgia",
+      "Impact",
+      "Microsoft YaHei",
+      "SimSun",
+      "Segoe UI",
+      "Tahoma",
+      "Times New Roman",
+      "Verdana"
+    ],
+    "rtc": {
+      "api": "absent"
+    },
+    "storageEstimate": 10
+  }
+}
